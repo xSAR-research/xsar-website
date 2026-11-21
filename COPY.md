@@ -16,7 +16,7 @@ Dev reference for user-facing copy. Shared chrome is duplicated across all pages
 - Australian English. Local human in Toowoomba, not a call centre.
 - xSAR means **Search Assess Respond**, never Rescue or Response.
 - The **X** is the unknown: the threat you can't see yet.
-- Leave `[phone]`, `[ABN]` and `[insurance details]` as visible placeholders until Charlie supplies the real values. Do not invent them.
+- Phone is **0492 585 723**, linked with `tel:+61492585723`. ABN is **64 471 365 583**. Leave `[insurance details]` as a visible placeholder until Charlie supplies the real value. Do not invent it.
 - Commercial prices belong on Services. Do not present the Lab as a philanthropic pitch on the paid-services pages.
 - Avoid hoodie-hacker imagery, exploit names, “we hack you” wording, client logos, and claims about any company's systems.
 - Home includes “How a break-in actually happens”: four plain steps (quiet entry, weeks unnoticed, data copied, systems locked), each paired with “what xSAR checks to stop it.”
@@ -33,7 +33,7 @@ Dev reference for user-facing copy. Shared chrome is duplicated across all pages
 - Logo in the header goes Home. Primary nav, in this order: Home · Services · How I work · About · Contact · Lab.
 - Brand strip at the top of the navigation on every page: **X** the unknown · **S** Search · **A** Assess · **R** Respond. The blue-team answer to red-team attacks.
 - Footer: Home · Services · How I work · About · Contact · Lab · Progress · Open Source · Supporters · Privacy · Disclosure.
-- Footer copyright: `© 2026 xSAR, Toowoomba, Queensland. Search, Assess, Respond.` plus the ABN placeholder. Do not describe the practice as “a philanthropic project” in the footer.
+- Footer copyright: `© 2026 xSAR, Toowoomba, Queensland. Search, Assess, Respond. ABN 64 471 365 583.` Do not describe the practice as “a philanthropic project” in the footer.
 
 ## Lab pages
 
