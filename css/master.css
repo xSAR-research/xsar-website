@@ -189,17 +189,19 @@ nav[aria-label="Primary"] {
   margin-bottom: 0.85rem;
 }
 
-.hero h1 + p {
-  max-width: 36rem;
-  font-size: 1.2rem;
-  color: var(--color-muted);
-  margin-bottom: 1.5rem;
-}
-
 .hero p {
   font-size: 1.125rem;
   color: var(--color-muted);
   margin-bottom: 1.5rem;
+}
+
+.hero p.hero-subline {
+  max-width: 54rem;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--color-text);
+  margin: 0 0 1.25rem;
+  line-height: 1.4;
 }
 
 /* CTA buttons — same large rounded-rect shape as primary nav; existing brand colours */
@@ -254,6 +256,12 @@ nav[aria-label="Primary"] {
   display: flex;
   gap: 0.75rem;
   flex-wrap: wrap;
+}
+
+.hero-weekend {
+  margin: 0.8rem 0 0;
+  font-size: 1rem;
+  color: var(--color-muted);
 }
 
 /* Cards / value sections */
@@ -797,6 +805,23 @@ footer .footer-nav a {
   }
 }
 
+.scam-check {
+  margin: 2rem 0;
+  padding: 1.25rem 1.4rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.scam-check h2 {
+  font-size: 1.35rem;
+  margin-bottom: 0.5rem;
+}
+
+.scam-check p:last-child {
+  margin-bottom: 0;
+}
+
 .business-details {
   margin-top: 2rem;
   padding: 1.25rem;
@@ -839,6 +864,14 @@ footer .footer-nav a {
 /* How a break-in actually happens */
 .break-in {
   margin: 2.25rem 0 2.5rem;
+}
+
+.break-in-pull {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-text);
+  max-width: 36rem;
+  margin: 0 0 1.25rem;
 }
 
 .break-in-steps {

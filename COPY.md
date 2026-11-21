@@ -66,7 +66,8 @@ Dev reference for user-facing copy. Shared chrome is duplicated across all pages
 
 Approved “from” guides, always quoted on a written scope:
 
-- Free 30-minute chat and public-info check (outside-view check) — Free
+- Free 10-minute chat and public-info check (outside-view check) — Free
+- Free 'is this a scam?' email check — Free
 - Scoped review — From A$1,500
 - Essential Eight Maturity Level 1 assessment — From A$3,000
 - Microsoft 365 / Google Workspace review — From A$1,500–3,000 (range not revised in the 21 November 2026 pass)
