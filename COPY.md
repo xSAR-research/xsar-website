@@ -16,7 +16,7 @@ Dev reference for user-facing copy. Shared chrome is duplicated across all pages
 - Australian English. Local human in Toowoomba, not a call centre.
 - xSAR means **Search Assess Respond**, never Rescue or Response.
 - The **X** is the unknown: the threat you can't see yet.
-- Phone is **0492 585 723**, linked with `tel:+61492585723`. ABN is **64 471 365 583**. Leave `[insurance details]` as a visible placeholder until Charlie supplies the real value. Do not invent it.
+- Phone is **0492 585 723**, linked with `tel:+61492585723`. ABN is **64 471 365 583**. Do not mention insurance on the site until Charlie supplies a line to add.
 - Commercial prices belong on Services. Do not present the Lab as a philanthropic pitch on the paid-services pages.
 - Avoid hoodie-hacker imagery, exploit names, “we hack you” wording, client logos, and claims about any company's systems.
 - Home includes “How a break-in actually happens”: four plain steps (quiet entry, weeks unnoticed, data copied, systems locked), each paired with “what xSAR checks to stop it.”

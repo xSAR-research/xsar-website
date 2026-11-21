@@ -703,7 +703,7 @@ footer .footer-nav a {
   margin: 0 0 1.5rem;
 }
 
-/* Visible placeholders still waiting on a real value (insurance) */
+/* Reserved for a later filled-in value (for example insurance), if Charlie adds one */
 .placeholder {
   display: inline-block;
   padding: 0 0.3rem;
