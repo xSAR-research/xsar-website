@@ -30,7 +30,7 @@
 
 html {
   scroll-behavior: smooth;
-  /* Solid site colour sits under the transparent body + particles layer */
+  /* Solid site colour sits under the transparent body + quiet-probe layer */
   background-color: var(--color-bg);
 }
 
@@ -70,7 +70,7 @@ a:hover {
   color: var(--color-cta);
 }
 
-/* 4. Layout — relative + z-index so content sits above #particles-js */
+/* 4. Layout — relative + z-index so content sits above #quiet-probe */
 header, main, footer {
   /* max-width: 68rem; */
   width: 100%;
@@ -180,13 +180,23 @@ nav[aria-label="Primary"] {
 }
 
 .hero h1 {
-  /* One line at desktop; wrap naturally on small screens (no nowrap). */
-  font-size: clamp(1.75rem, 2.2vw + 0.75rem, 2.5rem);
-  margin-bottom: 0.75rem;
+  /* Full content width, one line at desktop; wrap naturally on small screens (no nowrap). */
+  font-size: clamp(1.9rem, 2.5vw + 0.7rem, 2.7rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  max-width: none;
+  margin-bottom: 0.85rem;
+}
+
+.hero h1 + p {
+  max-width: 36rem;
+  font-size: 1.2rem;
+  color: var(--color-muted);
+  margin-bottom: 1.5rem;
 }
 
 .hero p {
-  /* max-width: 38rem; */
   font-size: 1.125rem;
   color: var(--color-muted);
   margin-bottom: 1.5rem;
@@ -440,7 +450,7 @@ button[type="submit"] {
   }
 
   .hero h1 {
-    font-size: 1.9rem;
+    font-size: clamp(1.85rem, 8.2vw, 2.15rem);
   }
 
   .cards {
@@ -478,8 +488,8 @@ footer .footer-nav a {
   font-weight: 600;
 }
 
-/* Particles background — full-screen behind content (Vincent Garreau particles.js) */
-#particles-js {
+/* Quiet probe background — full-screen behind content, no layout shift */
+#quiet-probe {
   position: fixed;
   top: 0;
   left: 0;
@@ -494,13 +504,13 @@ footer .footer-nav a {
   overflow: hidden;
 }
 
-#particles-js canvas.particles-js-canvas-el {
+#quiet-probe canvas {
   display: block;
   position: absolute;
   top: 0;
   left: 0;
-  width: 100% !important;
-  height: 100% !important;
+  width: 100%;
+  height: 100%;
 }
 
 /* Contact: photo left, bio right */
