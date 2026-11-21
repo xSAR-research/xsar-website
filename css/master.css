@@ -88,12 +88,20 @@ main {
 /* Header with logo top-left + nav */
 header {
   display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+  padding-top: 1rem;
+  padding-bottom: 0.85rem;
+}
+
+.header-bar {
+  display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  border-bottom: 1px solid var(--color-border);
-  padding-top: 1rem;
-  padding-bottom: 1rem;
+  width: 100%;
 }
 
 .logo {
@@ -276,6 +284,7 @@ label {
 
 input[type="text"],
 input[type="email"],
+select,
 textarea {
   width: 100%;
   padding: 0.625rem 0.75rem;
@@ -353,7 +362,7 @@ button[type="submit"] {
 
 /* 7. Responsive: desktop-first (default), collapse nav to hamburger on mobile */
 @media (max-width: 40em) {
-  header {
+  .header-bar {
     flex-wrap: wrap;
   }
 
@@ -658,4 +667,160 @@ footer .footer-nav a {
     max-width: 10rem;
     max-height: 3.25rem;
   }
+}
+
+/* Brand strip: X / Search / Assess / Respond at the top of the navigation */
+.brand-strip {
+  margin: 0;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.95rem;
+  color: var(--color-muted);
+  line-height: 1.45;
+}
+
+.brand-strip strong {
+  color: var(--color-text);
+}
+
+.brand-strip .brand-tag {
+  display: inline;
+}
+
+@media (max-width: 40em) {
+  .brand-strip .brand-tag {
+    display: block;
+    margin-top: 0.2rem;
+  }
+}
+
+/* Lab / services callouts */
+.lab-note,
+.scope-note {
+  background: var(--color-surface);
+  border-left: 3px solid var(--color-primary);
+  padding: 0.85rem 1rem;
+  margin: 0 0 1.5rem;
+}
+
+/* Visible placeholders Charlie still needs to fill */
+.placeholder {
+  display: inline-block;
+  padding: 0 0.3rem;
+  border: 1px dashed var(--color-accent);
+  background: #fff;
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+/* Services price table */
+.price-table-wrap {
+  overflow-x: auto;
+  margin: 1.5rem 0 2rem;
+}
+
+.price-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-surface);
+}
+
+.price-table caption {
+  text-align: left;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+  color: var(--color-text);
+}
+
+.price-table th,
+.price-table td {
+  border-bottom: 1px solid var(--color-border);
+  padding: 0.8rem 0.7rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.price-table th {
+  background: #fff;
+  font-weight: 600;
+}
+
+.price-table td:last-child {
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+@media (max-width: 40em) {
+  .price-table caption {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    text-align: left;
+    white-space: normal;
+  }
+  .price-table thead {
+    display: none;
+  }
+  .price-table,
+  .price-table tbody,
+  .price-table tr,
+  .price-table th,
+  .price-table td {
+    display: block;
+    width: 100%;
+    white-space: normal;
+  }
+  .price-table tr {
+    border: 1px solid var(--color-border);
+    background: #fff;
+    margin-bottom: 0.85rem;
+    padding: 0.25rem 0;
+  }
+  .price-table th,
+  .price-table td {
+    border-bottom: none;
+    padding: 0.35rem 0.75rem;
+  }
+  .price-table td:last-child {
+    white-space: normal;
+    padding-bottom: 0.75rem;
+  }
+}
+
+.business-details {
+  margin-top: 2rem;
+  padding: 1.25rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.business-details h2 {
+  margin-bottom: 0.5rem;
+}
+
+.business-details dl {
+  margin: 0;
+}
+
+.business-details dt {
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
+.business-details dd {
+  margin: 0;
+}
+
+.how-list {
+  padding-left: 1.2rem;
+}
+
+.how-list li {
+  margin-bottom: 0.65rem;
+}
+
+.source {
+  font-size: 0.95rem;
+  color: var(--color-muted);
 }
