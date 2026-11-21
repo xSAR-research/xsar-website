@@ -5,6 +5,7 @@ Dev reference for user-facing copy. Shared chrome is duplicated across all pages
 ## Messaging (every page)
 
 - Firmly blue team. Defence, not offence.
+- Theme: “I think like an attacker so you don't have to meet one.”
 - “I don't break in. I find the doors before someone else does.”
 - A **Red Team Penetrator** is a real attacker, explained in the same breath so laypeople are not left guessing. Repeat the term, with that short definition, on Home and How I work.
 - Nothing touches their systems without written permission.
@@ -17,6 +18,11 @@ Dev reference for user-facing copy. Shared chrome is duplicated across all pages
 - The **X** is the unknown: the threat you can't see yet.
 - Leave `[phone]`, `[ABN]` and `[insurance details]` as visible placeholders until Charlie supplies the real values. Do not invent them.
 - Commercial prices belong on Services. Do not present the Lab as a philanthropic pitch on the paid-services pages.
+- Avoid hoodie-hacker imagery, exploit names, “we hack you” wording, client logos, and claims about any company's systems.
+- Home includes “How a break-in actually happens”: four plain steps (quiet entry, weeks unnoticed, data copied, systems locked), each paired with “what xSAR checks to stop it.”
+- How I work includes “Think like an attacker, act like a guard”, the scam test (“If anyone says they've found a hole and wants paying to tell you, that's extortion. Legitimate security work asks first.”), and “Attackers work 24/7. A business that only watches Monday to Friday is unwatched every weekend.” Keep the honest limit: xSAR does not offer 24/7 incident response.
+- Lab has a “Demo lab” section marked coming soon: a future video on Charlie's own vulnerable test site, never a client's.
+- About states: “45 years in tech, including how attackers think. I use it only for defence.”
 
 ## Brand and HTML
 
@@ -24,9 +30,9 @@ Dev reference for user-facing copy. Shared chrome is duplicated across all pages
 - `<html lang="en-AU">` on all pages.
 - `og:image` path: `https://xsar.com.au/images/xsar-logo.png` (lowercase filename).
 - Home `og:url`: `https://xsar.com.au/` (canonical home; do not also promote `/index.html`).
-- Logo in the header goes Home. Primary nav, in this order: Services · How I work · About · Contact · Lab.
+- Logo in the header goes Home. Primary nav, in this order: Home · Services · How I work · About · Contact · Lab.
 - Brand strip at the top of the navigation on every page: **X** the unknown · **S** Search · **A** Assess · **R** Respond. The blue-team answer to red-team attacks.
-- Footer: Services · How I work · About · Contact · Lab · Progress · Open Source · Supporters · Privacy · Disclosure.
+- Footer: Home · Services · How I work · About · Contact · Lab · Progress · Open Source · Supporters · Privacy · Disclosure.
 - Footer copyright: `© 2026 xSAR, Toowoomba, Queensland. Search, Assess, Respond.` plus the ABN placeholder. Do not describe the practice as “a philanthropic project” in the footer.
 
 ## Lab pages
@@ -55,3 +61,14 @@ Dev reference for user-facing copy. Shared chrome is duplicated across all pages
 - Security contact: `security@xsar.com.au`, published in `/.well-known/security.txt` with `Canonical` and `Policy`.
 - Form default subject: `xSAR website: free chat`
 - Always include the password warning: don't send passwords, recovery codes, private keys or copies of ID.
+
+## Services prices (ex GST)
+
+Approved “from” guides, always quoted on a written scope:
+
+- Free 30-minute chat and public-info check (outside-view check) — Free
+- Scoped review — From A$1,500
+- Essential Eight Maturity Level 1 assessment — From A$3,000
+- Microsoft 365 / Google Workspace review — From A$1,500–3,000 (range not revised in the 21 November 2026 pass)
+- Secure code / dependency review, monthly re-check, and the half-day tabletop workshop (“Saturday morning, your systems are locked. What do you do?”) — quoted on scope; do not invent a figure
+- Partner / referral — Let's talk

@@ -134,7 +134,7 @@ nav[aria-label="Primary"] {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.8rem 1.4rem; /* roomy inner margin */
+  padding: 0.7rem 1.1rem; /* roomy enough, fits Home plus five items at 1280 */
   min-height: 48px;
   border-radius: 0.85rem; /* large rounded corners, not a pill */
   border: 1px solid var(--color-border);
@@ -142,7 +142,7 @@ nav[aria-label="Primary"] {
   text-decoration: none;
   color: var(--color-text);
   font-weight: 600;
-  font-size: 1.05rem;
+  font-size: 1rem;
   line-height: 1.2;
   transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
@@ -745,8 +745,8 @@ footer .footer-nav a {
   font-weight: 600;
 }
 
+.price-table td.price,
 .price-table td:last-child {
-  white-space: nowrap;
   font-weight: 600;
 }
 
@@ -823,4 +823,77 @@ footer .footer-nav a {
 .source {
   font-size: 0.95rem;
   color: var(--color-muted);
+}
+
+
+/* How a break-in actually happens */
+.break-in {
+  margin: 2.25rem 0 2.5rem;
+}
+
+.break-in-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.break-in-steps li {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem 1.1rem;
+  counter-increment: break-in;
+}
+
+.break-in-steps {
+  counter-reset: break-in;
+}
+
+.break-in-steps h3 {
+  margin-bottom: 0.45rem;
+}
+
+.break-in-steps h3::before {
+  content: counter(break-in) ". ";
+  color: var(--color-accent);
+}
+
+.break-in-steps p:last-child {
+  margin-bottom: 0;
+}
+
+.xsar-check {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text);
+}
+
+.demo-lab {
+  margin: 1.75rem 0 2rem;
+}
+
+.coming-soon {
+  background: var(--color-surface);
+  border-left: 3px solid var(--color-accent);
+  padding: 0.85rem 1rem;
+  margin: 0;
+}
+
+@media (max-width: 40em) {
+  .break-in-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .price-table td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    font-weight: 600;
+    color: var(--color-muted);
+    margin-bottom: 0.15rem;
+    font-size: 0.85rem;
+  }
 }

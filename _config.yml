@@ -1,0 +1,9 @@
+# GitHub Pages site config (repo file, not a Pages or Cloudflare setting).
+# Jekyll is used so README.md and COPY.md stay in the repo but are not
+# served on xsar.com.au. .well-known is included so security.txt publishes.
+# .nojekyll is intentionally omitted: it would disable this exclude list.
+include:
+  - .well-known
+exclude:
+  - README.md
+  - COPY.md
