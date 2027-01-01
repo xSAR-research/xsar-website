@@ -8,7 +8,7 @@ Dev reference for user-facing copy. Shared chrome is duplicated across all pages
 - Theme: “I think like an attacker so you don't have to meet one.”
 - “I don't break in. I find the doors before someone else does.”
 - A **Red Team Penetrator** is a real attacker, explained in the same breath so laypeople are not left guessing. Repeat the term, with that short definition, on Home and How I work.
-- Nothing touches their systems without written permission.
+- Nothing touches their systems without written permission. Since 1 January 2027 this is said once per relevant page, in the consent block near the bottom.
 - Never imply “I looked at your site and found a hole.”
 - Essential Eight is ASD's baseline, described in plain English.
 - Stats only if verified. The approved figure is: average reported cybercrime loss **A$55,400 per small business** and **A$141,300 per medium business** (ASD Annual Cyber Threat Report 2025–26). Name the source on the page.
@@ -30,9 +30,9 @@ Dev reference for user-facing copy. Shared chrome is duplicated across all pages
 - `<html lang="en-AU">` on all pages.
 - `og:image` path: `https://xsar.com.au/images/xsar-logo.png` (lowercase filename).
 - Home `og:url`: `https://xsar.com.au/` (canonical home; do not also promote `/index.html`).
-- Logo in the header goes Home. Primary nav, in this order: Home · Services · How I work · About · Contact · Lab.
+- Logo in the header goes Home. Primary nav, in this order: Home · Services · How I work · About · Contact · Lab · Progress · Open Source · Testimonials (same items in the mobile burger menu).
 - Brand strip at the top of the navigation on every page: **X** the unknown · **S** Search · **A** Assess · **R** Respond. The blue-team answer to red-team attacks.
-- Footer: Home · Services · How I work · About · Contact · Lab · Progress · Open Source · Supporters · Privacy · Disclosure.
+- Footer: Home · Services · How I work · About · Contact · Lab · Progress · Open Source · Testimonials · Supporters · Privacy · Disclosure.
 - Footer copyright: `© 2026 xSAR, Toowoomba, Queensland. Search, Assess, Respond. ABN 64 471 365 583.` Do not describe the practice as “a philanthropic project” in the footer.
 
 ## Lab pages
@@ -62,14 +62,14 @@ Dev reference for user-facing copy. Shared chrome is duplicated across all pages
 - Form default subject: `xSAR website: free chat`
 - Always include the password warning: don't send passwords, recovery codes, private keys or copies of ID.
 
-## Services prices (ex GST)
+## Services and pricing (from 1 January 2027)
 
-Approved “from” guides, always quoted on a written scope:
+No "from" prices are published. The services stay listed, and the call to action is the free review: the free 10-minute chat and public-info check. Charlie will discuss pricing later, directly with the client.
 
 - Free 10-minute chat and public-info check (outside-view check) — Free
 - Free 'is this a scam?' email check — Free
-- Scoped review — From A$1,500
-- Essential Eight Maturity Level 1 assessment — From A$3,000
-- Microsoft 365 / Google Workspace review — From A$1,500–3,000 (range not revised in the 21 November 2026 pass)
-- Secure code / dependency review, monthly re-check, and the half-day tabletop workshop (“Saturday morning, your systems are locked. What do you do?”) — quoted on scope; do not invent a figure
-- Partner / referral — Let's talk
+- Scoped review, Essential Eight Maturity Level 1 assessment, Microsoft 365 / Google Workspace review, secure code / dependency review, monthly re-check, half-day tabletop workshop, partner / referral — listed without a price
+
+## Permission wording (from 1 January 2027)
+
+Written permission is still required before any hands-on work. Say it once per relevant page, warmly, in the "We do nothing without your explicit consent." block near the bottom (Home, Services, How I work, About). Don't repeat "signed scope" or "written permission" through the body copy.
