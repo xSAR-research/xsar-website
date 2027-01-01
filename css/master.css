@@ -1062,3 +1062,58 @@ footer .footer-nav a {
   font-size: 0.95rem;
   color: var(--color-muted);
 }
+
+/* Homepage honeypot stat and T-Pot attack map: side by side on desktop, stacked on smaller screens */
+.honeypot-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  align-items: start;
+  margin: 1.25rem 0;
+}
+
+.honeypot-pair .honeypot-note {
+  margin: 0;
+  align-self: stretch;
+}
+
+.honeypot-map {
+  margin: 0;
+  min-width: 0;
+}
+
+.honeypot-map img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+
+.honeypot-map-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  max-width: 100%;
+  padding: 1rem;
+  border: 2px dashed var(--color-accent);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: var(--color-muted);
+  font-weight: 600;
+  text-align: center;
+}
+
+.honeypot-map figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  color: var(--color-muted);
+}
+
+@media (max-width: 50em) {
+  .honeypot-pair {
+    grid-template-columns: 1fr;
+  }
+}
