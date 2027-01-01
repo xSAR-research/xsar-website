@@ -33,7 +33,7 @@ Dev reference for user-facing copy. Shared chrome is duplicated across all pages
 - Logo in the header goes Home. Primary nav, in this order: Home · Services · How I work · About · Contact · Lab · Progress · Open Source · Testimonials (same items in the mobile burger menu).
 - Brand strip at the top of the navigation on every page: **X** the unknown · **S** Search · **A** Assess · **R** Respond. The blue-team answer to red-team attacks.
 - Footer: Home · Services · How I work · About · Contact · Lab · Progress · Open Source · Testimonials · Supporters · Privacy · Disclosure.
-- Footer copyright: `© 2026 xSAR, Toowoomba, Queensland. Search, Assess, Respond. ABN 64 471 365 583.` Do not describe the practice as “a philanthropic project” in the footer.
+- Footer copyright: `© 2027 xSAR, Toowoomba, Queensland. Search, Assess, Respond. ABN 64 471 365 583.` Do not describe the practice as “a philanthropic project” in the footer.
 
 ## Lab pages
 

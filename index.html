@@ -137,20 +137,43 @@
         </aside>
         <figure class="honeypot-map">
           <!--
-            IMAGE PLACEHOLDER for Charlie: when supplying the cropped T-Pot attack map screenshot,
-            save it as images/tpot-attack-map.png and replace the dashed div below with this markup.
-            Adjust width and height to the actual image dimensions.
+            IMAGE PLACEHOLDERS for Charlie: when supplying the cropped T-Pot attack map screenshot,
+            save a thumbnail about 600px wide as images/tpot-attack-map-thumb.webp (or .png)
+            and the full 1920x1080 version as images/tpot-attack-map-1080p.png.
+            Then replace both dashed placeholders below (honeypot-map-slots) with this markup.
+            Adjust the thumbnail width and height if its actual dimensions differ.
+            Keep the dialog; js/honeypot-lightbox.js opens it, and the link opens the full image without JavaScript.
 
-            <img src="images/tpot-attack-map.png" alt="Map of live attack attempts reaching xSAR's T-Pot honeypot on a Toowoomba home connection" width="1200" height="675" loading="lazy">
+            <a class="honeypot-map-link" href="images/tpot-attack-map-1080p.png" title="Open the full-size map">
+              <img src="images/tpot-attack-map-thumb.webp" alt="Map of live attack attempts reaching xSAR's T-Pot honeypot on a Toowoomba home connection" width="600" height="338" loading="lazy">
+            </a>
 
-            BEFORE COMMITTING: check the real image carefully for any public IP address, hostname
-            or LAN details (such as private IP addresses), and crop or redact them. Delete this comment once done.
+            The dialog loads the full-size image from that link when the thumbnail is clicked:
+            <img src="images/tpot-attack-map-1080p.png" alt="Map of live attack attempts reaching xSAR's T-Pot honeypot on a Toowoomba home connection" width="1920" height="1080">
+
+            BEFORE COMMITTING: the full image will show the Toowoomba location on the T-Pot map,
+            which is fine at city level. Check both the thumbnail and the full image and confirm that
+            no public IP address, hostname, exact coordinates or LAN details are visible.
+            Crop or redact any such details. Delete this comment once done.
           -->
-          <div class="honeypot-map-placeholder" role="img" aria-label="Image placeholder: T-Pot attack map screenshot to come">
-            <span aria-hidden="true">Image placeholder: T-Pot attack map screenshot to come</span>
+          <div class="honeypot-map-slots">
+            <div class="honeypot-map-placeholder">
+              <span>Thumbnail placeholder</span>
+              <small>images/tpot-attack-map-thumb.webp, about 600px wide</small>
+            </div>
+            <p class="honeypot-map-full-placeholder"><strong>Full-size image placeholder</strong><br>images/tpot-attack-map-1080p.png, 1920×1080</p>
           </div>
           <figcaption>Live attacks hitting xSAR's honeypot on a Toowoomba home connection</figcaption>
         </figure>
+        <dialog class="honeypot-lightbox" id="honeypot-lightbox" aria-label="T-Pot attack map, full size">
+          <div class="honeypot-lightbox-inner">
+            <div class="honeypot-lightbox-bar">
+              <button type="button" class="honeypot-lightbox-close" autofocus>Close</button>
+            </div>
+            <img class="honeypot-lightbox-image" alt="" width="1920" height="1080">
+            <p class="honeypot-lightbox-caption">Live attacks hitting xSAR's honeypot on a Toowoomba home connection</p>
+          </div>
+        </dialog>
       </div>
       <p>You don't need a big company's budget to start. <a href="contact.html">Book a free 10-minute chat</a> and see what your business shows the internet.</p>
     </section>
@@ -171,8 +194,9 @@
   <footer>
     <nav class="footer-nav" aria-label="Footer"><a href="index.html">Home</a><a href="services.html">Services</a><a href="how-i-work.html">How I work</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="lab.html">Lab</a><a href="progress.html">Progress</a><a href="open-source.html">Open Source</a><a href="testimonials.html">Testimonials</a><a href="supporters.html">Supporters</a><a href="privacy.html">Privacy</a><a href="disclosure.html">Disclosure</a></nav>
     <p>xSAR — Search, Assess, Respond. Toowoomba, Queensland.</p>
-    <p>&copy; 2026 xSAR, Toowoomba, Queensland. Search, Assess, Respond. ABN 64 471 365 583.</p>
+    <p>&copy; 2027 xSAR, Toowoomba, Queensland. Search, Assess, Respond. ABN 64 471 365 583.</p>
   </footer>
   <script src="js/quiet-probe.js" defer></script>
+  <script src="js/honeypot-lightbox.js" defer></script>
 </body>
 </html>
